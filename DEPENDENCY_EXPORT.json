@@ -587,6 +587,24 @@
       "evidence_class": "exact_identifiability_theorem",
       "exact_head": "30ca034fea121a678ef84342e1400d4ebfc1d3fa",
       "validation": "tests/reference/test_rfc_chemistry_carrier_scale_identifiability.py"
+    },
+    {
+      "claim_id": "RFC.GSC4F.GLOBAL_SE3_GAUGE_QUOTIENT",
+      "status": "EXACT_GLOBAL_SE3_QUOTIENT_THEOREM / EXECUTABLE_REFERENCE_PATCH_GAUGE_CERTIFIER / RELATIVE_RIGID_GEOMETRY_SOURCE_INPUT_OPEN",
+      "source_path": "closure/einstein/RF_GSC4F_GLOBAL_SE3_GAUGE_QUOTIENT.md",
+      "evidence_class": "source_formalism_status"
+    },
+    {
+      "claim_id": "RFC.GSC4G.RIGID_OVERLAP_COCYCLE",
+      "status": "EXACT_CONNECTED_COCYCLE_RECONSTRUCTION_THEOREM / EXECUTABLE_HOLONOMY_CERTIFIER / NUMERIC_OVERLAP_COCYCLE_SOURCE_INPUT_OPEN",
+      "source_path": "closure/einstein/RF_GSC4G_RIGID_OVERLAP_COCYCLE_RECONSTRUCTION.md",
+      "evidence_class": "source_formalism_status"
+    },
+    {
+      "claim_id": "RFC.GSC3H.3PLUS1_TWO_EPOCH_CONSTRUCTOR_V013",
+      "status": "CANDIDATE_ONLY / EXACT_LINEAR_TWO_EPOCH_CHANGE_OF_COORDINATES / EXTERNAL_ARCHIVE_MODEL_LEVEL_BINDING / PHYSICAL_PRODUCTION_CLAIM_FALSE / CANON_ALLOWED_FALSE",
+      "source_path": "experiments/toe_solver_candidate_v0_1/RF_GSC3H_3PLUS1_TWO_EPOCH_CONSTRUCTOR_V0_13.md",
+      "evidence_class": "candidate_formalism_validation"
     }
   ],
   "local_edges": [
@@ -1218,6 +1236,23 @@
       "from": "RFC.F6.COVARIANT_SOURCE",
       "to": "RFC.CHEMISTRY.CARRIER_SCALE_IDENTIFIABILITY_NOGO",
       "authority": "CANONICAL"
+    },
+    {
+      "from": "RFC.GSC4F.GLOBAL_SE3_GAUGE_QUOTIENT",
+      "to": "RFC.GSC4G.RIGID_OVERLAP_COCYCLE",
+      "authority": "CANONICAL"
+    },
+    {
+      "from": "RFC.GSC4G.RIGID_OVERLAP_COCYCLE",
+      "to": "RFC.GSC4A.SOURCE_ASSEMBLED_SHARED_ATLAS",
+      "authority": "CANONICAL_FRONTIER"
+    },
+    {
+      "from": "RFC.GSC3H.3PLUS1_TWO_EPOCH_CONSTRUCTOR_V013",
+      "to": "RFC.GSC3A.CLOCK_TRANSVERSE_MATCHING_FLOW",
+      "authority": "CANDIDATE_ONLY",
+      "promotion_required": true,
+      "promotion_gate": "FULL_PHYSICAL_3PLUS1_PRODUCTION_BINDING_REQUIRED"
     }
   ]
 }
